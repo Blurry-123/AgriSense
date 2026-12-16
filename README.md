@@ -12,7 +12,6 @@ To analyse historical agricultural data for Odisha, identify crop and district-l
 - Use SQL to answer analytical questions about production, yield and rainfall.
 - Compare regression models for yield estimation.
 - Test whether rainfall features improve predictive performance.
-- Communicate insights through a Power BI dashboard.
 
 ## Data used
 
