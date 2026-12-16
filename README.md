@@ -3,8 +3,6 @@
 
 AgriSense is a data science and analytics project exploring crop production, crop yield and rainfall patterns across districts of Odisha. It brings together data preparation, exploratory analysis, PostgreSQL queries, machine-learning experiments and Power BI dashboard development.
 
-> **Project status:** Data analysis and model evaluation are completed. Power BI dashboard development is in progress. Model results are experimental, not a production-ready forecasting service.
-
 ## Aim
 To analyse historical agricultural data for Odisha, identify crop and district-level patterns, and evaluate machine-learning approaches for crop-yield estimation.
 
