@@ -63,8 +63,7 @@ The district/crop/year feature set performed best on this holdout. Rainfall feat
 - Pandas and NumPy
 - Scikit-learn
 - PostgreSQL and pgAdmin
-- Power BI Desktop
-- Matplotlib, Seaborn and Plotly (where used in notebooks)
+- Matplotlib, Seaborn and Plotly
 
 ## Repository structure
 
