@@ -28,7 +28,7 @@ To analyse historical agricultural data for Odisha, identify crop and district-l
 4. PostgreSQL analysis of production, yield, district rankings, seasonal/yearly trends and rainfall.
 5. Comparison of Linear Regression, Random Forest and Gradient Boosting.
 6. Chronological evaluation: train on years through 2004 and test on 2005.
-7. Power BI dashboard development.
+
 
 ## Machine-learning results
 
